@@ -3,7 +3,7 @@
 <p align="center">
   A full-stack grocery shopping application built to practice real-world eCommerce features using modern web technologies.
   <br />
-  <a href="https://grocery-store-shrid.vercel.app/" target="_blank"><strong>View Live Demo ➔</strong></a>
+  <a href="https://grocery-store.vercel.app/" target="_blank"><strong>View Live Demo ➔</strong></a>
 </p>
 
 ---
@@ -107,7 +107,7 @@ grocery-store/
 ### 📚 Clone & Install
 
 ```bash
-git clone https://github.com/shridmishra/grocery-store.git
+git clone https://github.com/sr-anthony/grocery-store.git
 cd grocery-store
 ```
 
